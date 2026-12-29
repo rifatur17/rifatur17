@@ -56,9 +56,9 @@ def build():
        '**Relevant coursework:** '+', '.join(d['coursework'])+'.',
        '## Research & analysis',
        '**'+d['research']['title']+'**',
-       '**Research team lead · four-person team.** Led work from research design through Python analysis and paper writing for a between-subjects experiment. The analysis uses pandas, SciPy and scikit-learn.',
+       '**First author and research team lead.** Led work from research design through Python analysis and paper writing for a between-subjects experiment. The analysis uses pandas, SciPy and scikit-learn.',
        '| Study evidence | Reported result |\n| :--- | :--- |\n| Valid participants | 183 |\n| Source-label recall | 50.8% |\n| Consumer-trust prediction | Cross-validated ridge R² = 0.578 |\n| Anti-consumption classification | Cross-validated logistic-regression AUC = 0.879 |',
-       'These are study-specific analysis results. The profile does not imply publication acceptance.',
+       'Our paper was presented at the 29th International Conference on Computer and Information Technology (IEEE ICCIT 2026), Cox’s Bazar, Bangladesh, 18–20 December 2026. [Study and certificate](https://rifatur17.github.io/research/)',
        f'[Research repository]({d["research"]["repo"]}) · [Paper]({d["research"]["paper"]}) · [Analysis results]({d["research"]["results"]})',
        '## Leadership',
        '- **Thesis team lead:** coordinated a four-member team through study design, analysis and writing.\n- **Academic project team lead:** coordinated .NET and Web Technologies projects, assigned tasks and contributed to implementation and delivery.',
@@ -96,7 +96,7 @@ def build():
             '<a href="https://github.com/rifatur17/G-Energy-Project-Demo">\n'+picture('energy','G Energy — React and ASP.NET Core charging demonstration. Animated UI and API workflow illustration.')+'\n</a>',
             '[Repository](https://github.com/rifatur17/G-Energy-Project-Demo)',
             '<a href="'+d['research']['repo']+'">\n'+picture('research','Unnoticed Disclosure — four-person research team; 183 valid participants; Python analysis. Illustrated research workflow.')+'\n</a>',
-            '**Research team lead · four-person team.** [Repository]('+d['research']['repo']+') · [Paper]('+d['research']['paper']+') · [Analysis results]('+d['research']['results']+')']
+            '**First author and research team lead** · Presented at **IEEE ICCIT 2026** · [Certificate](https://rifatur17.github.io/assets/ICCIT-2026-3205.jpeg)\n\n[Repository]('+d['research']['repo']+') · [Paper]('+d['research']['paper']+') · [Analysis results]('+d['research']['results']+')']
     top += ['## GitHub overview',
             picture('stats',f'Public metadata snapshot on {metadata["snapshot_date"]}: {metadata["public_repositories"]} public repositories, {len(metadata["primary_languages_by_repo"])} primary repository languages and {metadata["showcased_projects"]} showcased projects. Language distribution is by repository, not a skill rating.'),
             f'[Snapshot details](data/profile-public-metadata.json) · Public repository metadata, updated {metadata["snapshot_date"]}.']

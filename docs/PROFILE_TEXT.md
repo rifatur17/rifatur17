@@ -77,7 +77,7 @@ Bachelor of Science in Computer Science & Engineering — student
 
 **Unnoticed Disclosure: Readers Do Not Register AI Source Labels on De-Influencing Content**
 
-**Research team lead · four-person team.** Led work from research design through Python analysis and paper writing for a between-subjects experiment. The analysis uses pandas, SciPy and scikit-learn.
+**First author and research team lead.** Led work from research design through Python analysis and paper writing for a between-subjects experiment. The analysis uses pandas, SciPy and scikit-learn.
 
 | Study evidence | Reported result |
 | :--- | :--- |
@@ -86,7 +86,7 @@ Bachelor of Science in Computer Science & Engineering — student
 | Consumer-trust prediction | Cross-validated ridge R² = 0.578 |
 | Anti-consumption classification | Cross-validated logistic-regression AUC = 0.879 |
 
-These are study-specific analysis results. The profile does not imply publication acceptance.
+Our paper was presented at the 29th International Conference on Computer and Information Technology (IEEE ICCIT 2026), Cox’s Bazar, Bangladesh, 18–20 December 2026. [Study and certificate](https://rifatur17.github.io/research/)
 
 [Research repository](https://github.com/rifatur17/Unnoticed-Disclosure-Readers-Do-Not-Register-AI-Source-Labels-on-De-Influencing-Content) · [Paper](https://github.com/rifatur17/Unnoticed-Disclosure-Readers-Do-Not-Register-AI-Source-Labels-on-De-Influencing-Content/blob/main/paper/Unnoticed%20Disclosure%20Readers%20Do%20Not%20Register%20AI.pdf) · [Analysis results](https://github.com/rifatur17/Unnoticed-Disclosure-Readers-Do-Not-Register-AI-Source-Labels-on-De-Influencing-Content/blob/main/results/results.txt)
 
